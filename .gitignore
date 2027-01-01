@@ -1,0 +1,11 @@
+.env*
+.DS_Store
+*.tgz
+__pycache__/
+*.egg-info/
+.venv/
+node_modules/
+.dart_tool/
+build/
+dist/
+pubspec.lock
